@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARGOS Test</string>
+    <string name="header_title">ARGOS TEST SAVOLLARI</string>
+    <string name="header_sub">@ARGOSTEST · qo\'shimcha testlar</string>
+    <string name="btn_telegram">Telegram\'da ochish</string>
+    <string name="btn_bot">Test boti</string>
+    <string name="btn_site">Sayt</string>
+    <string name="no_app">Ilova topilmadi</string>
+</resources>
