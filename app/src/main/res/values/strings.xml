@@ -6,5 +6,8 @@
     <string name="btn_telegram">Telegram\'da ochish</string>
     <string name="btn_bot">Test boti</string>
     <string name="btn_site">Sayt</string>
+    <string name="btn_refresh">Yangilash</string>
+    <string name="btn_more">Eskiroq postlar</string>
+    <string name="loading_error">Yuklab bo\'lmadi. Internetni tekshirib, "Yangilash" ni bosing.</string>
     <string name="no_app">Ilova topilmadi</string>
 </resources>
